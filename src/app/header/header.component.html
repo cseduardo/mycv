@@ -1,0 +1,16 @@
+<tr>
+    <td>
+        {{header.name}} <br>
+        {{header.goalLife}} <br>
+    </td>
+    <td>
+        <img [src]="header.photoUrl" alt="Foto de {{header.name}}" class="header-photo" width="200" height="200">
+    </td>
+    <td>
+        {{header.email}} <br>
+        {{header.phoneNumber}} <br>
+         {{header.location}} <br>
+         {{header.socialNetwork?.linkedin}} <br>
+         {{header.socialNetwork?.github }} <br>
+    </td>
+</tr>

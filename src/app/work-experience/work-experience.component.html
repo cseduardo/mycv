@@ -1,0 +1,14 @@
+<p>work-experience works!</p>
+<p>{{workExperienceService.accesoExperienciaLaboral}} </p>
+<ul *ngFor="let experience of experiencias">
+    <li>
+        {{experience.startDate | date:'MMMM/yyyy'}} - {{experience.endDate | date:'MMMM/yyyy'}}     <i>{{experience.location}}</i><br>
+        <b>{{experience.position}}</b><br>
+        {{experience.company}}<br>
+    </li>
+  <!-- <li>
+    {{experience.position}} en {{experience.company}} 
+    desde {{experience.startDate | date:'MMMM/yyyy'}} 
+    hasta {{experience.endDate | date:'MMMM/yyyy'}}
+  </li> -->
+</ul>
